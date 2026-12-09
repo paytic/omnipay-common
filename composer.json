@@ -33,9 +33,9 @@
     "omnipay/common": "^3.0",
     "bytic/data-objects": "^1.0",
     "psr/http-message": "^1.0|^2.0",
-    "symfony/http-client": "^6.0|^7.0",
-    "symfony/dotenv": "^6.0|^7.0",
-    "symfony/psr-http-message-bridge": "^2.1|^6.0|^7.0",
+    "symfony/http-client": "^6.0|^7.0|^8.0",
+    "symfony/dotenv": "^6.0|^7.0|^8.0",
+    "symfony/psr-http-message-bridge": "^2.1|^6.0|^7.0|^8.0",
     "phpseclib/phpseclib": "~3.0"
   },
   "require-dev": {
